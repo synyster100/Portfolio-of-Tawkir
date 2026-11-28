@@ -123,24 +123,44 @@ export const works = [
     link: "https://www.skarion.com/"
   },
   {
-    title: "Barakah Agency",
-    category: "Agency Website",
+    title: "Funcsters",
+    category: "Product Platform",
     year: "2024",
     description:
-      "A creative agency website showcasing services and portfolio with modern design.",
-    tags: ["Next.js", "React", "Responsive UI", "Design"],
-    image: "/work/barakah-agency.png",
-    link: "https://www.barakah.agency/"
+      "Modern web platform with engaging user experience and clean design.",
+    tags: ["Next.js", "React", "UI/UX", "Responsive"],
+    image: "/work/funcsters.png",
+    link: "https://www.funcsters.io/"
   },
   {
-    title: "Call Shiv AI",
-    category: "AI Product",
-    year: "2024",
+    title: "Portfolio of Ali Ahnaf Abid Mayukh",
+    category: "Personal Portfolio",
+    year: "2025",
     description:
-      "AI-powered communication platform with intuitive interface and modern features.",
-    tags: ["Next.js", "React", "AI", "Responsive UI"],
-    image: "/work/callshivai.png",
-    link: "https://www.callshivai.com/"
+      "Portfolio for a civil and environmental engineer focused on geospatial data, research, and CAD work.",
+    tags: ["Next.js", "React", "Responsive UI", "Portfolio"],
+    image: "/work/mayukh.png",
+    link: "https://mayukh-omega.vercel.app/"
+  },
+  {
+    title: "Portfolio of Showvik Das",
+    category: "Personal Portfolio",
+    year: "2025",
+    description:
+      "Portfolio for an OSP design engineer highlighting fiber network design and AutoCAD projects.",
+    tags: ["Next.js", "React", "Responsive UI", "Portfolio"],
+    image: "/work/showvik.png",
+    link: "https://showvik-das.vercel.app/"
+  },
+  {
+    title: "ByteSpace",
+    category: "E-Learning Platform",
+    year: "2025",
+    description:
+      "Online course platform with course discovery, creator tools, and a clean learning experience.",
+    tags: ["Next.js", "React", "E-Learning", "Responsive UI"],
+    image: "/work/bytespace.png",
+    link: "https://bytespace-sage.vercel.app/"
   },
   {
     title: "Pentest Pilot",
@@ -153,14 +173,14 @@ export const works = [
     link: "https://pentestpilot.com/"
   },
   {
-    title: "Funcsters",
-    category: "Product Platform",
+    title: "Barakah Agency",
+    category: "Agency Website",
     year: "2024",
     description:
-      "Modern web platform with engaging user experience and clean design.",
-    tags: ["Next.js", "React", "UI/UX", "Responsive"],
-    image: "/work/funcsters.png",
-    link: "https://www.funcsters.io/"
+      "A creative agency website showcasing services and portfolio with modern design.",
+    tags: ["Next.js", "React", "Responsive UI", "Design"],
+    image: "/work/barakah-agency.png",
+    link: "https://www.barakah.agency/"
   },
   {
     title: "Evolved Podcast Academy",
